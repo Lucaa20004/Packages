@@ -1,0 +1,17 @@
+# Never upload local data, secrets or build output to Vercel.
+backend/data/
+**/*.mv.db
+**/*.trace.db
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+**/application-local.*
+**/node_modules/
+backend/target/
+frontend/dist/
+.claude/
+.idea/
+.vscode/
