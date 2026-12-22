@@ -1,0 +1,12 @@
+{
+  "name": "pletl-pack",
+  "private": true,
+  "description": "Pletl Pack: register packages for Pletl vans.",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
