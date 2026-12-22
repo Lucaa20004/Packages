@@ -181,7 +181,7 @@ export function RoutesPage() {
 
       {deleting && (
         <ConfirmDialog
-          title={t('routes.deleteTitle', { name: deleting.name })}
+          title={deleting.packageCount > 0 ? t('routes.deleteBlockedTitle', { name: deleting.name }) : t('routes.deleteTitle', { name: deleting.name })}
           text={deleting.packageCount > 0 ? t('routes.deleteBlocked', { count: deleting.packageCount }) : t('routes.deleteText')}
           confirmLabel={t('routes.deleteConfirm')}
           busy={busy}

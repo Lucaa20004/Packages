@@ -80,5 +80,6 @@ describe('numbers', () => {
     expect(amountForInput('85.00', 'ro-RO')).toBe('85')
     expect(amountForInput('12.50', 'en-GB')).toBe('12.50')
     expect(amountForInput(null, 'en-GB')).toBe('')
+    expect(amountForInput('7.50', 'de-DE', false)).toBe('7,5')
   })
 })

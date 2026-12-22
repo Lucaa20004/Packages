@@ -28,7 +28,10 @@
   },
   "hub": {
     "title": "Packages",
-    "count": { "one": "{count} package", "other": "{count} packages" },
+    "count": {
+      "one": "{count} package",
+      "other": "{count} packages"
+    },
     "searchLabel": "Search packages",
     "searchPlaceholder": "Code, name, phone or city",
     "routeFilter": "Route",
@@ -76,7 +79,10 @@
     "destinationHint": "Type the destination city, e.g. Munich",
     "destinationPlaceholder": "Destination city",
     "searchingRoutes": "Looking for routes…",
-    "routesFound": { "one": "1 route goes to {city}", "other": "{count} routes go to {city}" },
+    "routesFound": {
+      "one": "1 route goes to {city}",
+      "other": "{count} routes go to {city}"
+    },
     "chooseRoute": "Choose the route",
     "noRouteTitle": "No route goes to “{city}”",
     "noRouteText": "Check the spelling, or add the city to a route first.",
@@ -114,8 +120,14 @@
     "title": "Routes",
     "subtitle": "The roads your vans drive. Vans travel each route in both directions.",
     "newRoute": "New route",
-    "cities": { "one": "{count} city", "other": "{count} cities" },
-    "packages": { "one": "{count} package", "other": "{count} packages" },
+    "cities": {
+      "one": "{count} city",
+      "other": "{count} cities"
+    },
+    "packages": {
+      "one": "{count} package",
+      "other": "{count} packages"
+    },
     "noPackages": "No packages",
     "emptyTitle": "No routes yet",
     "emptyText": "Add your first route: give it a name and list the cities in the order the van drives.",
@@ -133,13 +145,20 @@
     "moveDown": "Move {city} down",
     "dragHandle": "Drag to reorder {city}",
     "removeCity": "Remove {city}",
-    "cityLocked": { "one": "Used by {count} package, so it cannot be removed.", "other": "Used by {count} packages, so it cannot be removed." },
+    "cityLocked": {
+      "one": "Used by {count} package, so it cannot be removed.",
+      "other": "Used by {count} packages, so it cannot be removed."
+    },
     "save": "Save route",
     "saved": "Route saved",
     "deleteTitle": "Delete route “{name}”?",
     "deleteText": "The route and its cities will be removed for good.",
+    "deleteBlockedTitle": "“{name}” is still in use",
     "deleteConfirm": "Yes, delete route",
-    "deleteBlocked": { "one": "This route cannot be deleted because {count} package uses it. Delete or move that package first.", "other": "This route cannot be deleted because {count} packages use it. Delete or move those packages first." },
+    "deleteBlocked": {
+      "one": "This route cannot be deleted because {count} package uses it. Delete or move that package first.",
+      "other": "This route cannot be deleted because {count} packages use it. Delete or move those packages first."
+    },
     "deleted": "Route deleted",
     "samplesTitle": "Sample data",
     "samplesText": "The app includes example routes and packages with fake customers ({routes} routes, {packages} packages) so you can try it out.",
@@ -154,9 +173,15 @@
     "unknown": "Something went wrong. Please try again.",
     "validation": "Please check the fields marked in red.",
     "notFound": "This could not be found. It may have been deleted.",
-    "server": { "error": "Something went wrong on the server. Please try again." },
-    "request": { "invalid": "The request was not understood. Please reload the page and try again." },
-    "package": { "notFound": "This package no longer exists. It may have been deleted." },
+    "server": {
+      "error": "Something went wrong on the server. Please try again."
+    },
+    "request": {
+      "invalid": "The request was not understood. Please reload the page and try again."
+    },
+    "package": {
+      "notFound": "This package no longer exists. It may have been deleted."
+    },
     "customerName": {
       "required": "Enter the customer's name.",
       "tooLong": "The name is too long (at most 120 characters)."
@@ -178,8 +203,12 @@
       "tooLarge": "This weight is too high.",
       "positive": "The weight must be more than 0, or leave it empty."
     },
-    "fromCity": { "required": "Choose where the package starts." },
-    "toCity": { "required": "Choose where the package goes." },
+    "fromCity": {
+      "required": "Choose where the package starts."
+    },
+    "toCity": {
+      "required": "Choose where the package goes."
+    },
     "city": {
       "notOnRoute": "This city is not on the chosen route.",
       "sameFromTo": "The start and destination must be different cities."
@@ -194,8 +223,14 @@
       "cityNameTooLong": "A city name is too long (at most 100 characters).",
       "tooFewCities": "A route needs at least 2 cities.",
       "duplicateCity": "{city} is on the list twice.",
-      "inUse": { "one": "“{route}” cannot be deleted because {count} package uses it. Delete or move that package first.", "other": "“{route}” cannot be deleted because {count} packages use it. Delete or move those packages first." },
-      "cityInUse": { "one": "{city} cannot be removed because {count} package goes from or to it. Your changes are still here.", "other": "{city} cannot be removed because {count} packages go from or to it. Your changes are still here." }
+      "inUse": {
+        "one": "“{route}” cannot be deleted because {count} package uses it. Delete or move that package first.",
+        "other": "“{route}” cannot be deleted because {count} packages use it. Delete or move those packages first."
+      },
+      "cityInUse": {
+        "one": "{city} cannot be removed because {count} package goes from or to it. Your changes are still here.",
+        "other": "{city} cannot be removed because {count} packages go from or to it. Your changes are still here."
+      }
     }
   }
 }

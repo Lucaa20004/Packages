@@ -28,7 +28,11 @@
   },
   "hub": {
     "title": "Colete",
-    "count": { "one": "{count} colet", "few": "{count} colete", "other": "{count} de colete" },
+    "count": {
+      "one": "{count} colet",
+      "few": "{count} colete",
+      "other": "{count} de colete"
+    },
     "searchLabel": "Caută colete",
     "searchPlaceholder": "Cod, nume, telefon sau oraș",
     "routeFilter": "Rută",
@@ -76,7 +80,11 @@
     "destinationHint": "Scrie orașul de destinație, de ex. München",
     "destinationPlaceholder": "Orașul de destinație",
     "searchingRoutes": "Se caută rutele…",
-    "routesFound": { "one": "1 rută merge la {city}", "few": "{count} rute merg la {city}", "other": "{count} de rute merg la {city}" },
+    "routesFound": {
+      "one": "1 rută merge la {city}",
+      "few": "{count} rute merg la {city}",
+      "other": "{count} de rute merg la {city}"
+    },
     "chooseRoute": "Alege ruta",
     "noRouteTitle": "Nicio rută nu merge la „{city}”",
     "noRouteText": "Verifică scrierea sau adaugă mai întâi orașul pe o rută.",
@@ -114,8 +122,16 @@
     "title": "Rute",
     "subtitle": "Drumurile pe care merg dubele. Fiecare rută se parcurge în ambele sensuri.",
     "newRoute": "Rută nouă",
-    "cities": { "one": "{count} oraș", "few": "{count} orașe", "other": "{count} de orașe" },
-    "packages": { "one": "{count} colet", "few": "{count} colete", "other": "{count} de colete" },
+    "cities": {
+      "one": "{count} oraș",
+      "few": "{count} orașe",
+      "other": "{count} de orașe"
+    },
+    "packages": {
+      "one": "{count} colet",
+      "few": "{count} colete",
+      "other": "{count} de colete"
+    },
     "noPackages": "Niciun colet",
     "emptyTitle": "Încă nu există rute",
     "emptyText": "Adaugă prima rută: dă-i un nume și scrie orașele în ordinea în care merge duba.",
@@ -133,13 +149,22 @@
     "moveDown": "Mută {city} mai jos",
     "dragHandle": "Trage pentru a muta {city}",
     "removeCity": "Elimină {city}",
-    "cityLocked": { "one": "Folosit de {count} colet, deci nu poate fi eliminat.", "few": "Folosit de {count} colete, deci nu poate fi eliminat.", "other": "Folosit de {count} de colete, deci nu poate fi eliminat." },
+    "cityLocked": {
+      "one": "Folosit de {count} colet, deci nu poate fi eliminat.",
+      "few": "Folosit de {count} colete, deci nu poate fi eliminat.",
+      "other": "Folosit de {count} de colete, deci nu poate fi eliminat."
+    },
     "save": "Salvează ruta",
     "saved": "Ruta a fost salvată",
     "deleteTitle": "Ștergi ruta „{name}”?",
     "deleteText": "Ruta și orașele ei vor fi șterse definitiv.",
+    "deleteBlockedTitle": "„{name}” este încă folosită",
     "deleteConfirm": "Da, șterge ruta",
-    "deleteBlocked": { "one": "Ruta nu poate fi ștearsă pentru că {count} colet o folosește. Șterge sau mută mai întâi acel colet.", "few": "Ruta nu poate fi ștearsă pentru că {count} colete o folosesc. Șterge sau mută mai întâi acele colete.", "other": "Ruta nu poate fi ștearsă pentru că {count} de colete o folosesc. Șterge sau mută mai întâi acele colete." },
+    "deleteBlocked": {
+      "one": "Ruta nu poate fi ștearsă pentru că {count} colet o folosește. Șterge sau mută mai întâi acel colet.",
+      "few": "Ruta nu poate fi ștearsă pentru că {count} colete o folosesc. Șterge sau mută mai întâi acele colete.",
+      "other": "Ruta nu poate fi ștearsă pentru că {count} de colete o folosesc. Șterge sau mută mai întâi acele colete."
+    },
     "deleted": "Ruta a fost ștearsă",
     "samplesTitle": "Date de exemplu",
     "samplesText": "Aplicația conține rute și colete de exemplu cu clienți inventați ({routes} rute, {packages} colete), ca să o poți încerca.",
@@ -154,9 +179,15 @@
     "unknown": "Ceva nu a mers. Te rugăm să încerci din nou.",
     "validation": "Verifică câmpurile marcate cu roșu.",
     "notFound": "Nu a fost găsit. Poate a fost șters.",
-    "server": { "error": "A apărut o problemă pe server. Te rugăm să încerci din nou." },
-    "request": { "invalid": "Cererea nu a fost înțeleasă. Reîncarcă pagina și încearcă din nou." },
-    "package": { "notFound": "Acest colet nu mai există. Poate a fost șters." },
+    "server": {
+      "error": "A apărut o problemă pe server. Te rugăm să încerci din nou."
+    },
+    "request": {
+      "invalid": "Cererea nu a fost înțeleasă. Reîncarcă pagina și încearcă din nou."
+    },
+    "package": {
+      "notFound": "Acest colet nu mai există. Poate a fost șters."
+    },
     "customerName": {
       "required": "Scrie numele clientului.",
       "tooLong": "Numele este prea lung (cel mult 120 de caractere)."
@@ -178,8 +209,12 @@
       "tooLarge": "Greutatea este prea mare.",
       "positive": "Greutatea trebuie să fie mai mare decât 0, sau las-o goală."
     },
-    "fromCity": { "required": "Alege de unde pleacă coletul." },
-    "toCity": { "required": "Alege unde merge coletul." },
+    "fromCity": {
+      "required": "Alege de unde pleacă coletul."
+    },
+    "toCity": {
+      "required": "Alege unde merge coletul."
+    },
     "city": {
       "notOnRoute": "Acest oraș nu este pe ruta aleasă.",
       "sameFromTo": "Plecarea și destinația trebuie să fie orașe diferite."
@@ -194,8 +229,16 @@
       "cityNameTooLong": "Numele unui oraș este prea lung (cel mult 100 de caractere).",
       "tooFewCities": "O rută are nevoie de cel puțin 2 orașe.",
       "duplicateCity": "{city} apare de două ori în listă.",
-      "inUse": { "one": "„{route}” nu poate fi ștearsă pentru că {count} colet o folosește. Șterge sau mută mai întâi acel colet.", "few": "„{route}” nu poate fi ștearsă pentru că {count} colete o folosesc. Șterge sau mută mai întâi acele colete.", "other": "„{route}” nu poate fi ștearsă pentru că {count} de colete o folosesc. Șterge sau mută mai întâi acele colete." },
-      "cityInUse": { "one": "{city} nu poate fi eliminat pentru că {count} colet pleacă de acolo sau merge acolo. Modificările tale sunt încă aici.", "few": "{city} nu poate fi eliminat pentru că {count} colete pleacă de acolo sau merg acolo. Modificările tale sunt încă aici.", "other": "{city} nu poate fi eliminat pentru că {count} de colete pleacă de acolo sau merg acolo. Modificările tale sunt încă aici." }
+      "inUse": {
+        "one": "„{route}” nu poate fi ștearsă pentru că {count} colet o folosește. Șterge sau mută mai întâi acel colet.",
+        "few": "„{route}” nu poate fi ștearsă pentru că {count} colete o folosesc. Șterge sau mută mai întâi acele colete.",
+        "other": "„{route}” nu poate fi ștearsă pentru că {count} de colete o folosesc. Șterge sau mută mai întâi acele colete."
+      },
+      "cityInUse": {
+        "one": "{city} nu poate fi eliminat pentru că {count} colet pleacă de acolo sau merge acolo. Modificările tale sunt încă aici.",
+        "few": "{city} nu poate fi eliminat pentru că {count} colete pleacă de acolo sau merg acolo. Modificările tale sunt încă aici.",
+        "other": "{city} nu poate fi eliminat pentru că {count} de colete pleacă de acolo sau merg acolo. Modificările tale sunt încă aici."
+      }
     }
   }
 }

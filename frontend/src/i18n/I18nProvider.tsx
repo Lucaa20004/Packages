@@ -46,7 +46,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       weight: (kg) => fmt.formatWeight(kg, locale),
       shortDate: (iso) => fmt.formatShortDate(iso, locale),
       longDate: (iso) => fmt.formatLongDate(iso, locale),
-      amountForInput: (amount) => fmt.amountForInput(amount, locale),
+      amountForInput: (amount, money) => fmt.amountForInput(amount, locale, money),
     }
   }, [language, setLanguage])
 

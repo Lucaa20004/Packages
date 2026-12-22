@@ -28,7 +28,10 @@
   },
   "hub": {
     "title": "Pakete",
-    "count": { "one": "{count} Paket", "other": "{count} Pakete" },
+    "count": {
+      "one": "{count} Paket",
+      "other": "{count} Pakete"
+    },
     "searchLabel": "Pakete suchen",
     "searchPlaceholder": "Code, Name, Telefon oder Stadt",
     "routeFilter": "Route",
@@ -76,7 +79,10 @@
     "destinationHint": "Zielstadt eingeben, z. B. Bukarest",
     "destinationPlaceholder": "Zielstadt",
     "searchingRoutes": "Routen werden gesucht…",
-    "routesFound": { "one": "1 Route fährt nach {city}", "other": "{count} Routen fahren nach {city}" },
+    "routesFound": {
+      "one": "1 Route fährt nach {city}",
+      "other": "{count} Routen fahren nach {city}"
+    },
     "chooseRoute": "Route wählen",
     "noRouteTitle": "Keine Route fährt nach „{city}“",
     "noRouteText": "Prüfen Sie die Schreibweise oder fügen Sie die Stadt zuerst einer Route hinzu.",
@@ -114,8 +120,14 @@
     "title": "Routen",
     "subtitle": "Die Strecken Ihrer Transporter. Jede Route wird in beide Richtungen gefahren.",
     "newRoute": "Neue Route",
-    "cities": { "one": "{count} Stadt", "other": "{count} Städte" },
-    "packages": { "one": "{count} Paket", "other": "{count} Pakete" },
+    "cities": {
+      "one": "{count} Stadt",
+      "other": "{count} Städte"
+    },
+    "packages": {
+      "one": "{count} Paket",
+      "other": "{count} Pakete"
+    },
     "noPackages": "Keine Pakete",
     "emptyTitle": "Noch keine Routen",
     "emptyText": "Legen Sie Ihre erste Route an: Geben Sie ihr einen Namen und listen Sie die Städte in Fahrtreihenfolge auf.",
@@ -133,13 +145,20 @@
     "moveDown": "{city} nach unten",
     "dragHandle": "{city} durch Ziehen verschieben",
     "removeCity": "{city} entfernen",
-    "cityLocked": { "one": "Wird von {count} Paket genutzt und kann daher nicht entfernt werden.", "other": "Wird von {count} Paketen genutzt und kann daher nicht entfernt werden." },
+    "cityLocked": {
+      "one": "Wird von {count} Paket genutzt und kann daher nicht entfernt werden.",
+      "other": "Wird von {count} Paketen genutzt und kann daher nicht entfernt werden."
+    },
     "save": "Route speichern",
     "saved": "Route gespeichert",
     "deleteTitle": "Route „{name}“ löschen?",
     "deleteText": "Die Route und ihre Städte werden endgültig entfernt.",
+    "deleteBlockedTitle": "„{name}“ wird noch genutzt",
     "deleteConfirm": "Ja, Route löschen",
-    "deleteBlocked": { "one": "Diese Route kann nicht gelöscht werden, weil {count} Paket sie nutzt. Löschen oder verschieben Sie dieses Paket zuerst.", "other": "Diese Route kann nicht gelöscht werden, weil {count} Pakete sie nutzen. Löschen oder verschieben Sie diese Pakete zuerst." },
+    "deleteBlocked": {
+      "one": "Diese Route kann nicht gelöscht werden, weil {count} Paket sie nutzt. Löschen oder verschieben Sie dieses Paket zuerst.",
+      "other": "Diese Route kann nicht gelöscht werden, weil {count} Pakete sie nutzen. Löschen oder verschieben Sie diese Pakete zuerst."
+    },
     "deleted": "Route gelöscht",
     "samplesTitle": "Beispieldaten",
     "samplesText": "Die App enthält Beispielrouten und -pakete mit erfundenen Kunden ({routes} Routen, {packages} Pakete), damit Sie sie ausprobieren können.",
@@ -154,9 +173,15 @@
     "unknown": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
     "validation": "Bitte prüfen Sie die rot markierten Felder.",
     "notFound": "Nicht gefunden. Es wurde vielleicht gelöscht.",
-    "server": { "error": "Auf dem Server ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut." },
-    "request": { "invalid": "Die Anfrage wurde nicht verstanden. Bitte laden Sie die Seite neu und versuchen Sie es erneut." },
-    "package": { "notFound": "Dieses Paket gibt es nicht mehr. Es wurde vielleicht gelöscht." },
+    "server": {
+      "error": "Auf dem Server ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+    },
+    "request": {
+      "invalid": "Die Anfrage wurde nicht verstanden. Bitte laden Sie die Seite neu und versuchen Sie es erneut."
+    },
+    "package": {
+      "notFound": "Dieses Paket gibt es nicht mehr. Es wurde vielleicht gelöscht."
+    },
     "customerName": {
       "required": "Geben Sie den Namen des Kunden ein.",
       "tooLong": "Der Name ist zu lang (höchstens 120 Zeichen)."
@@ -178,8 +203,12 @@
       "tooLarge": "Dieses Gewicht ist zu hoch.",
       "positive": "Das Gewicht muss größer als 0 sein, oder lassen Sie das Feld leer."
     },
-    "fromCity": { "required": "Wählen Sie, wo das Paket startet." },
-    "toCity": { "required": "Wählen Sie, wohin das Paket geht." },
+    "fromCity": {
+      "required": "Wählen Sie, wo das Paket startet."
+    },
+    "toCity": {
+      "required": "Wählen Sie, wohin das Paket geht."
+    },
     "city": {
       "notOnRoute": "Diese Stadt liegt nicht auf der gewählten Route.",
       "sameFromTo": "Start und Ziel müssen verschiedene Städte sein."
@@ -194,8 +223,14 @@
       "cityNameTooLong": "Ein Stadtname ist zu lang (höchstens 100 Zeichen).",
       "tooFewCities": "Eine Route braucht mindestens 2 Städte.",
       "duplicateCity": "{city} steht zweimal in der Liste.",
-      "inUse": { "one": "„{route}“ kann nicht gelöscht werden, weil {count} Paket sie nutzt. Löschen oder verschieben Sie dieses Paket zuerst.", "other": "„{route}“ kann nicht gelöscht werden, weil {count} Pakete sie nutzen. Löschen oder verschieben Sie diese Pakete zuerst." },
-      "cityInUse": { "one": "{city} kann nicht entfernt werden, weil {count} Paket dort startet oder dorthin geht. Ihre Änderungen sind noch da.", "other": "{city} kann nicht entfernt werden, weil {count} Pakete dort starten oder dorthin gehen. Ihre Änderungen sind noch da." }
+      "inUse": {
+        "one": "„{route}“ kann nicht gelöscht werden, weil {count} Paket sie nutzt. Löschen oder verschieben Sie dieses Paket zuerst.",
+        "other": "„{route}“ kann nicht gelöscht werden, weil {count} Pakete sie nutzen. Löschen oder verschieben Sie diese Pakete zuerst."
+      },
+      "cityInUse": {
+        "one": "{city} kann nicht entfernt werden, weil {count} Paket dort startet oder dorthin geht. Ihre Änderungen sind noch da.",
+        "other": "{city} kann nicht entfernt werden, weil {count} Pakete dort starten oder dorthin gehen. Ihre Änderungen sind noch da."
+      }
     }
   }
 }

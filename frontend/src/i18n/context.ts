@@ -12,7 +12,7 @@ export interface I18n {
   shortDate: (iso: string) => string
   longDate: (iso: string) => string
   /** API decimal "85.50" -> text for an input in the current language ("85,50"). */
-  amountForInput: (amount: string | null | undefined) => string
+  amountForInput: (amount: string | null | undefined, money?: boolean) => string
 }
 
 export const I18nContext = createContext<I18n | null>(null)

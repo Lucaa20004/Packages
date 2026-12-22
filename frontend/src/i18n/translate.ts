@@ -56,14 +56,17 @@ export function formatWeight(kg: string | number, locale: string): string {
   return `${new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(Number(kg))} kg`
 }
 
-/** "85.50" -> "85,50" in Romanian and German, for putting back into an input. */
-export function amountForInput(amount: string | null | undefined, locale: string): string {
+/**
+ * "85.50" -> "85,50" in Romanian and German, for putting back into an input.
+ * Money keeps 2 decimals ("12,50"); other amounts drop trailing zeros ("7,5").
+ */
+export function amountForInput(amount: string | null | undefined, locale: string, money = true): string {
   if (amount === null || amount === undefined || amount === '') return ''
   const decimal = new Intl.NumberFormat(locale).formatToParts(1.5).find((p) => p.type === 'decimal')?.value ?? '.'
   const [whole, fraction = ''] = amount.split('.')
   const trimmed = fraction.replace(/0+$/, '')
   if (trimmed === '') return whole
-  return `${whole}${decimal}${trimmed.length === 1 ? `${trimmed}0` : trimmed}`
+  return `${whole}${decimal}${money && trimmed.length === 1 ? `${trimmed}0` : trimmed}`
 }
 
 /** Short date for lists: "22 Dec, 14:05"; the year is shown when it is not this year. */

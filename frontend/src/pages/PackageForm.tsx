@@ -66,7 +66,7 @@ export function PackageForm({
           customerName: existing.customerName,
           phone: existing.phone,
           price: amountForInput(existing.price),
-          weightKg: amountForInput(existing.weightKg),
+          weightKg: amountForInput(existing.weightKg, false),
         }
       : EMPTY,
   )
