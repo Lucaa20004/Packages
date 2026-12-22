@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Link, Outlet, useLocation, useSearchParams } from 'react-router-dom'
 import { api, type Package } from '../api'
 import { ArrowRightIcon, BoxIcon, PlusIcon, SearchIcon, XIcon } from '../components/Icons'
@@ -13,20 +14,31 @@ export function HubPage() {
   const { t } = useI18n()
   const [params, setParams] = useSearchParams()
   const location = useLocation()
-  const query = params.get('q') ?? ''
+  // The box has its own state so fast typing is never lost; the address follows a moment later.
+  const [query, setQuery] = useState(() => params.get('q') ?? '')
   const routeParam = params.get('route')
   const routeId = routeParam ? Number(routeParam) : null
 
   const debouncedQuery = useDebounced(query.trim(), 200)
+  useEffect(() => {
+    setParams(
+      (old) => {
+        if ((old.get('q') ?? '') === debouncedQuery) return old
+        const next = new URLSearchParams(old)
+        if (debouncedQuery) next.set('q', debouncedQuery)
+        else next.delete('q')
+        return next
+      },
+      { replace: true },
+    )
+  }, [debouncedQuery, setParams])
   const packages = useLoad(() => api.listPackages(debouncedQuery, routeId), `${debouncedQuery}|${routeId}`)
   const routes = useLoad(() => api.listRoutes(), 'routes')
 
   function update(next: { q?: string; route?: string | null }) {
+    if (next.q !== undefined) setQuery(next.q)
     const merged = new URLSearchParams(params)
-    if (next.q !== undefined) {
-      if (next.q) merged.set('q', next.q)
-      else merged.delete('q')
-    }
+    if (next.q === '') merged.delete('q')
     if (next.route !== undefined) {
       if (next.route) merged.set('route', next.route)
       else merged.delete('route')
@@ -64,7 +76,7 @@ export function HubPage() {
             className="input min-h-14 pr-14 pl-12 text-[17px] [&::-webkit-search-cancel-button]:hidden"
             placeholder={t('hub.searchPlaceholder')}
             value={query}
-            onChange={(e) => update({ q: e.target.value })}
+            onChange={(e) => setQuery(e.target.value)}
           />
           {stale ? (
             <Spinner className="absolute top-1/2 right-5 -translate-y-1/2 text-neutral-400" />
