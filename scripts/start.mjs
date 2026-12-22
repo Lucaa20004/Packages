@@ -92,7 +92,7 @@ run(
   'backend',
   // Full path: some Windows setups do not look in the current folder for commands.
   isWindows ? `"${path.join(backendDir, 'mvnw.cmd')}"` : path.join(backendDir, 'mvnw'),
-  ['-q', 'spring-boot:run'],
+  ['-q', 'spring-boot:run', '-Dspring-boot.run.profiles=dev'],
   backendDir,
   '90',
 )
