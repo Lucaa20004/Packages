@@ -182,7 +182,7 @@
     "sample": "Beispiel"
   },
   "errors": {
-    "network": "Der Server ist nicht erreichbar. Prüfen Sie, ob Pletl Pack läuft und ob Sie im selben WLAN sind, und versuchen Sie es erneut.",
+    "network": "Der Server ist nicht erreichbar. Prüfen Sie die Internetverbindung und versuchen Sie es gleich noch einmal. Wenn es weiter passiert, sagen Sie Ihren Vorgesetzten Bescheid.",
     "unknown": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
     "validation": "Bitte prüfen Sie die rot markierten Felder.",
     "notFound": "Nicht gefunden. Es wurde vielleicht gelöscht.",

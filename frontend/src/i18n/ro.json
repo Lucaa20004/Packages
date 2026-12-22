@@ -188,7 +188,7 @@
     "sample": "Exemplu"
   },
   "errors": {
-    "network": "Serverul nu poate fi contactat. Verifică dacă Pletl Pack este pornit și dacă ești în aceeași rețea Wi-Fi, apoi încearcă din nou.",
+    "network": "Serverul nu poate fi contactat. Verifică conexiunea la internet și încearcă din nou peste câteva momente. Dacă problema continuă, anunță-ți șeful.",
     "unknown": "Ceva nu a mers. Te rugăm să încerci din nou.",
     "validation": "Verifică câmpurile marcate cu roșu.",
     "notFound": "Nu a fost găsit. Poate a fost șters.",
