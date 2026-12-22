@@ -56,6 +56,12 @@ export interface RouteInput {
   cities: { id: number | null; name: string }[]
 }
 
+export interface AuthState {
+  authenticated: boolean
+  /** false only when running locally without a login. */
+  authRequired: boolean
+}
+
 export interface SampleCounts {
   routes: number
   packages: number
@@ -82,6 +88,12 @@ export class ApiError extends Error {
   }
 }
 
+/** Called when the backend says the login is missing or has expired. */
+let onUnauthorized: (() => void) | null = null
+export function setUnauthorizedHandler(handler: (() => void) | null) {
+  onUnauthorized = handler
+}
+
 async function request<T>(method: string, url: string, body?: unknown): Promise<T> {
   let response: Response
   try {
@@ -106,6 +118,9 @@ async function request<T>(method: string, url: string, body?: unknown): Promise<
   if (!response.ok) {
     const error = json as { error?: string; params?: Record<string, string | number>; fieldErrors?: Record<string, string> } | null
     if (error?.error) {
+      if (response.status === 401 && error.error === 'auth.required' && !url.startsWith('/api/auth/')) {
+        onUnauthorized?.()
+      }
       throw new ApiError(response.status, error.error, error.params ?? {}, error.fieldErrors ?? {})
     }
     // No JSON body: the dev server could not reach the backend.
@@ -124,6 +139,10 @@ function query(params: Record<string, string | number | null | undefined>): stri
 }
 
 export const api = {
+  me: () => request<AuthState>('GET', '/api/auth/me'),
+  login: (password: string) => request<void>('POST', '/api/auth/login', { password }),
+  logout: () => request<void>('POST', '/api/auth/logout'),
+
   listPackages: (q: string, routeId: number | null) =>
     request<PackageList>('GET', `/api/packages${query({ q, routeId })}`),
   getPackage: (id: number) => request<Package>('GET', `/api/packages/${id}`),

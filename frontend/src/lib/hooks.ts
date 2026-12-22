@@ -21,6 +21,9 @@ export interface Loaded<T> {
  * Loads data and reloads whenever `key` changes. Keeps showing the previous data while
  * reloading, and ignores answers that arrive after a newer request was started.
  */
+/** Sent on window when staff log in again after their login expired. */
+export const LOGGED_IN_EVENT = 'pletl:logged-in'
+
 export function useLoad<T>(load: () => Promise<T>, key: string): Loaded<T> {
   const [attempt, setAttempt] = useState(0)
   const token = `${key}#${attempt}`
@@ -50,6 +53,15 @@ export function useLoad<T>(load: () => Promise<T>, key: string): Loaded<T> {
   }, [token])
 
   const reload = useCallback(() => setAttempt((n) => n + 1), [])
+
+  // After logging in again (the login had expired), load whatever failed because of it.
+  const failed = state.token === token && state.error !== null
+  useEffect(() => {
+    if (!failed) return
+    window.addEventListener(LOGGED_IN_EVENT, reload)
+    return () => window.removeEventListener(LOGGED_IN_EVENT, reload)
+  }, [failed, reload])
+
   return { data: state.data, error: state.error, loading: state.token !== token, reload }
 }
 

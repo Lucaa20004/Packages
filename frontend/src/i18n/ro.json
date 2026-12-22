@@ -26,6 +26,19 @@
     "back": "Înapoi",
     "clear": "Șterge textul"
   },
+  "login": {
+    "title": "Autentificare personal",
+    "text": "Pletl Pack conține numele și telefoanele clienților, de aceea doar personalul îl poate deschide.",
+    "expiredTitle": "Autentificați-vă din nou",
+    "expiredText": "Sesiunea s-a încheiat. Autentificați-vă pentru a continua: tot ce ați scris este încă aici.",
+    "password": "Parola personalului",
+    "show": "Arată",
+    "hide": "Ascunde",
+    "submit": "Intră",
+    "loggingIn": "Se verifică…",
+    "logout": "Ieșire",
+    "help": "Nu știți parola? Întrebați-vă șeful."
+  },
   "hub": {
     "title": "Colete",
     "count": {
@@ -239,6 +252,12 @@
         "few": "{city} nu poate fi eliminat pentru că {count} colete pleacă de acolo sau merg acolo. Modificările tale sunt încă aici.",
         "other": "{city} nu poate fi eliminat pentru că {count} de colete pleacă de acolo sau merg acolo. Modificările tale sunt încă aici."
       }
+    },
+    "auth": {
+      "required": "Sesiunea s-a încheiat. Autentificați-vă din nou.",
+      "passwordRequired": "Introduceți parola personalului.",
+      "wrongPassword": "Parola nu este corectă. Verificați-o și încercați din nou.",
+      "tooManyAttempts": "Prea multe parole greșite. Așteptați {minutes} minute, apoi încercați din nou."
     }
   }
 }

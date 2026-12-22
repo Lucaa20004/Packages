@@ -26,6 +26,19 @@
     "back": "Zurück",
     "clear": "Leeren"
   },
+  "login": {
+    "title": "Anmeldung für Mitarbeiter",
+    "text": "Pletl Pack enthält Namen und Telefonnummern von Kunden, deshalb können es nur Mitarbeiter öffnen.",
+    "expiredTitle": "Bitte erneut anmelden",
+    "expiredText": "Ihre Anmeldung ist abgelaufen. Melden Sie sich an, um weiterzumachen: Alles, was Sie eingegeben haben, ist noch da.",
+    "password": "Mitarbeiter-Passwort",
+    "show": "Zeigen",
+    "hide": "Verbergen",
+    "submit": "Anmelden",
+    "loggingIn": "Anmeldung…",
+    "logout": "Abmelden",
+    "help": "Passwort nicht bekannt? Fragen Sie Ihre Vorgesetzten."
+  },
   "hub": {
     "title": "Pakete",
     "count": {
@@ -231,6 +244,12 @@
         "one": "{city} kann nicht entfernt werden, weil {count} Paket dort startet oder dorthin geht. Ihre Änderungen sind noch da.",
         "other": "{city} kann nicht entfernt werden, weil {count} Pakete dort starten oder dorthin gehen. Ihre Änderungen sind noch da."
       }
+    },
+    "auth": {
+      "required": "Ihre Anmeldung ist abgelaufen. Bitte melden Sie sich erneut an.",
+      "passwordRequired": "Geben Sie das Mitarbeiter-Passwort ein.",
+      "wrongPassword": "Das Passwort ist nicht richtig. Prüfen Sie es und versuchen Sie es erneut.",
+      "tooManyAttempts": "Zu viele falsche Passwörter. Warten Sie {minutes} Minuten und versuchen Sie es dann erneut."
     }
   }
 }

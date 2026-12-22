@@ -26,6 +26,19 @@
     "back": "Back",
     "clear": "Clear"
   },
+  "login": {
+    "title": "Staff login",
+    "text": "Pletl Pack holds customer names and phone numbers, so only staff can open it.",
+    "expiredTitle": "Please log in again",
+    "expiredText": "Your login has ended. Log in to continue: everything you typed is still here.",
+    "password": "Staff password",
+    "show": "Show",
+    "hide": "Hide",
+    "submit": "Log in",
+    "loggingIn": "Logging in…",
+    "logout": "Log out",
+    "help": "Don't know the password? Ask your manager."
+  },
   "hub": {
     "title": "Packages",
     "count": {
@@ -231,6 +244,12 @@
         "one": "{city} cannot be removed because {count} package goes from or to it. Your changes are still here.",
         "other": "{city} cannot be removed because {count} packages go from or to it. Your changes are still here."
       }
+    },
+    "auth": {
+      "required": "Your login has ended. Please log in again.",
+      "passwordRequired": "Enter the staff password.",
+      "wrongPassword": "That password is not right. Check it and try again.",
+      "tooManyAttempts": "Too many wrong passwords. Wait {minutes} minutes, then try again."
     }
   }
 }

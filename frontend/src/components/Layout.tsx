@@ -1,6 +1,7 @@
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { useAuth } from '../auth/context'
 import { useI18n } from '../i18n/context'
-import { BoxIcon, PlusIcon, RouteIcon } from './Icons'
+import { BoxIcon, LogoutIcon, PlusIcon, RouteIcon } from './Icons'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { Logo } from './Logo'
 
@@ -18,6 +19,7 @@ function tabClass({ isActive }: { isActive: boolean }) {
 
 export function Layout() {
   const { t } = useI18n()
+  const { authRequired, logout } = useAuth()
   const { pathname } = useLocation()
   const onNewPage = pathname === '/new'
   const hubActive = pathname === '/' || pathname.startsWith('/packages')
@@ -34,7 +36,7 @@ export function Layout() {
       <header className="sticky top-0 z-30 border-b border-neutral-200 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 sm:px-6">
           <Link to="/" aria-label={t('app.name')} className="-ml-1 rounded-xl p-1">
-            <Logo />
+            <Logo compact={authRequired} />
           </Link>
           <nav aria-label={t('nav.mainMenu')} className="ml-4 hidden gap-1 md:flex">
             <NavLink to="/" className={() => navClass({ isActive: hubActive })} end>
@@ -48,6 +50,11 @@ export function Layout() {
           </nav>
           <div className="flex-1" />
           <LanguageSwitcher />
+          {authRequired && (
+            <button type="button" onClick={logout} className="btn-icon" title={t('login.logout')} aria-label={t('login.logout')}>
+              <LogoutIcon size={20} />
+            </button>
+          )}
           <Link to="/new" className="btn-primary hidden md:inline-flex" aria-current={onNewPage ? 'page' : undefined}>
             <PlusIcon size={20} strokeWidth={2.5} />
             {t('nav.newPackage')}
