@@ -19,7 +19,8 @@ function step(title, command, args, cwd) {
 }
 
 if (!existsSync(path.join(frontend, 'node_modules'))) step('Install frontend packages', 'npm', ['install'], frontend)
-step('Backend tests', isWindows ? 'mvnw.cmd' : './mvnw', ['-q', 'test'], path.join(root, 'backend'))
+const backend = path.join(root, 'backend')
+step('Backend tests', isWindows ? `"${path.join(backend, 'mvnw.cmd')}"` : path.join(backend, 'mvnw'), ['-q', 'test'], backend)
 step('Frontend type check', 'npx', ['tsc', '-b'], frontend)
 step('Frontend lint', 'npx', ['oxlint'], frontend)
 step('Frontend tests', 'npx', ['vitest', 'run'], frontend)

@@ -63,7 +63,7 @@ if (!existsSync(path.join(frontendDir, 'node_modules'))) {
 const children = []
 
 function run(name, command, args, cwd, colour) {
-  const child = spawn(command, args, { cwd, shell: isWindows && command.endsWith('.cmd'), env: process.env })
+  const child = spawn(command, args, { cwd, shell: isWindows && command.endsWith('.cmd"'), env: process.env })
   const prefix = `\x1b[${colour}m${name.padEnd(8)}\x1b[0m│ `
   const pipe = (stream, out) => {
     let buffer = ''
@@ -90,7 +90,8 @@ console.log(`\n${pink(bold('Pletl Pack'))} is starting… ${grey('(the first sta
 
 run(
   'backend',
-  isWindows ? 'mvnw.cmd' : './mvnw',
+  // Full path: some Windows setups do not look in the current folder for commands.
+  isWindows ? `"${path.join(backendDir, 'mvnw.cmd')}"` : path.join(backendDir, 'mvnw'),
   ['-q', 'spring-boot:run'],
   backendDir,
   '90',
